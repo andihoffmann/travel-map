@@ -1,0 +1,240 @@
+{
+  "settings": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "speed": 1.5,
+    "font": "Montserrat"
+  },
+  "text": {
+    "intro_line1": "MY TRAVEL YEAR",
+    "intro_line2": "2025",
+    "outro_title": "BY THE NUMBERS",
+    "outro_trips": "{flights} {flights_word} · {cruises} {cruises_word}",
+    "outro_earth": "= {laps}× around the Earth",
+    "thousands_sep": ",",
+    "words": {
+      "flight": [
+        "flight",
+        "flights"
+      ],
+      "cruise": [
+        "cruise",
+        "cruises"
+      ]
+    }
+  },
+  "places": {
+    "Zurich": {
+      "lat": 47.46,
+      "lon": 8.55
+    },
+    "Lisbon": {
+      "lat": 38.77,
+      "lon": -9.13,
+      "label": "left"
+    },
+    "Porto": {
+      "lat": 41.24,
+      "lon": -8.68,
+      "label": "left"
+    },
+    "Athens": {
+      "lat": 37.94,
+      "lon": 23.95
+    },
+    "Piraeus": {
+      "lat": 37.94,
+      "lon": 23.62,
+      "label": "left"
+    },
+    "Mykonos": {
+      "lat": 37.45,
+      "lon": 25.33
+    },
+    "Santorini": {
+      "lat": 36.42,
+      "lon": 25.43
+    },
+    "Tokyo": {
+      "lat": 35.55,
+      "lon": 139.78
+    },
+    "Kyoto": {
+      "lat": 35.01,
+      "lon": 135.77,
+      "label": "left"
+    },
+    "Osaka Airport": {
+      "lat": 34.43,
+      "lon": 135.23,
+      "pin": false
+    }
+  },
+  "chapters": [
+    {
+      "title": "April",
+      "subtitle": "Road trip through Portugal",
+      "legs": [
+        {
+          "mode": "plane",
+          "from": "Zurich",
+          "to": "Lisbon",
+          "date": "12 Apr"
+        },
+        {
+          "mode": "car",
+          "from": "Lisbon",
+          "to": "Porto",
+          "via": [
+            [
+              39.75,
+              -8.85
+            ]
+          ],
+          "date": "15 Apr"
+        },
+        {
+          "mode": "plane",
+          "from": "Porto",
+          "to": "Zurich",
+          "date": "20 Apr"
+        }
+      ]
+    },
+    {
+      "title": "July",
+      "subtitle": "Greek island cruise",
+      "legs": [
+        {
+          "mode": "plane",
+          "from": "Zurich",
+          "to": "Athens",
+          "date": "5 Jul"
+        },
+        {
+          "mode": "ship",
+          "from": "Piraeus",
+          "to": "Mykonos",
+          "via": [
+            [
+              37.72,
+              23.85
+            ],
+            [
+              37.62,
+              24.15
+            ],
+            [
+              37.52,
+              24.62
+            ],
+            [
+              37.33,
+              25.05
+            ]
+          ],
+          "date": "6 Jul"
+        },
+        {
+          "mode": "ship",
+          "from": "Mykonos",
+          "to": "Santorini",
+          "via": [
+            [
+              37.1,
+              25.45
+            ],
+            [
+              36.7,
+              25.5
+            ]
+          ],
+          "date": "8 Jul"
+        },
+        {
+          "mode": "ship",
+          "from": "Santorini",
+          "to": "Piraeus",
+          "via": [
+            [
+              36.7,
+              25.0
+            ],
+            [
+              37.05,
+              24.75
+            ],
+            [
+              37.33,
+              24.25
+            ],
+            [
+              37.62,
+              24.15
+            ],
+            [
+              37.72,
+              23.85
+            ]
+          ],
+          "date": "12 Jul"
+        },
+        {
+          "mode": "plane",
+          "from": "Athens",
+          "to": "Zurich",
+          "date": "12 Jul"
+        }
+      ]
+    },
+    {
+      "title": "October",
+      "subtitle": "Two weeks in Japan",
+      "legs": [
+        {
+          "mode": "plane",
+          "from": "Zurich",
+          "to": "Tokyo",
+          "date": "3 Oct"
+        },
+        {
+          "mode": "car",
+          "from": "Tokyo",
+          "to": "Kyoto",
+          "via": [
+            [
+              35.45,
+              139.3
+            ],
+            [
+              35.25,
+              138.4
+            ],
+            [
+              34.85,
+              137.6
+            ],
+            [
+              35.05,
+              136.6
+            ]
+          ],
+          "date": "9 Oct"
+        },
+        {
+          "mode": "car",
+          "from": "Kyoto",
+          "to": "Osaka Airport",
+          "date": "17 Oct"
+        },
+        {
+          "mode": "plane",
+          "from": "Osaka Airport",
+          "to": "Zurich",
+          "date": "17 Oct"
+        }
+      ]
+    }
+  ]
+}

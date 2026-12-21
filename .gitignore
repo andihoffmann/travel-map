@@ -1,0 +1,10 @@
+# your own trips stay private
+trips.json
+
+# downloaded map data
+data/
+
+# output
+*.mp4
+still_*.png
+__pycache__/
